@@ -23,6 +23,30 @@
 - **Откриване на исторически и текущи билдове (`scripts/Find-VBRBuilds.ps1`, `scripts/Find-VB365Builds.ps1`)** – обхожда известните билдове от KB списъците и тества шаблоните за имена на файлове в CDN на Veeam, като записва валидните линкове и размери в CSV файлове (`data/VBR-found.csv`, `data/VB365-found.csv`).
 - **Изтегляне на VB365 ISO файлове (`scripts/Download-VB365.ps1`)** – проверява наличността или изтегля списък с VB365 v8 ISO файлове с `curl.exe` (с поддръжка за продължаване на прекъснато изтегляне) и изчислява SHA-256 хеш.
 
+## Структура
+
+```text
+claude-artifact-veeam-new-versions/
+├── assets/
+│   └── logo.ico
+├── data/
+│   ├── VB365-found.csv
+│   ├── VBO-URLs.txt
+│   └── VBR-found.csv
+├── docs/
+│   └── screenshot.png
+├── scripts/
+│   ├── Check-VeeamBuilds.ps1
+│   ├── Download-VB365.ps1
+│   ├── Find-VB365Builds.ps1
+│   └── Find-VBRBuilds.ps1
+├── .gitignore
+├── CLAUDE.md
+├── index.html
+├── LICENSE
+└── README.md
+```
+
 ## Изисквания
 
 - **За уеб таблото (`index.html`):** всеки модерен браузър.
