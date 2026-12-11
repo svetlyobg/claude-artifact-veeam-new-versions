@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veeam – нови версии</title>
+<meta name="claude:search" content="Тракер на билдовете на Veeam Backup &amp; Replication и Veeam Backup for Microsoft 365. Показва последните версии с директни линкове от CDN и готови curl команди за изтегляне на големи ISO файлове, плюс пълен списък с търсене. Обновява се всяка седмица в понеделник.">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* VOICE: технически, сбит, сигурен – като таблото на ops екип
+   IDEA: табло за пуснати билдове (release board) на Veeam
+   PICTURE: двете карти „последна версия“ с голям номер на билда
+   COLOUR and TYPE: Veeam зелено #00d15f върху дълбоко зелено/черно; Inter Tight + Inter + JetBrains Mono за команди
+   LAYOUT: заглавна лента, две карти, после пълни списъци с търсене */
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f4,#07130e);--panel:light-dark(#fff,#0e2219);--ink:light-dark(#0b1f17,#e8f3ec);--mute:light-dark(#55695f,#8fa89a);--line:light-dark(#d6e2da,#1d3a2c);--g:#00b336;--g2:light-dark(#00963c,#00d15f);--hot:#ff6f59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+code,.cmd{font:13px/1.5 "JetBrains Mono",ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+a{color:var(--g2)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<style>
+.top{background:#00463c;color:#fff;background:linear-gradient(135deg,#003d2a,#00241a 70%)}
+.hd{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hd img{width:88px;height:88px;border-radius:18px;flex:none}
+.hd h1{font-size:clamp(30px,5vw,48px)}
+.hd p{margin:6px 0 0;color:#b9d8c6}
+.status{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1px solid #1f6b4a;border-radius:999px;padding:6px 14px;font-size:14px;color:#dff3e7;white-space:nowrap}
+.pill b{color:#00d15f}
+.news{margin-top:18px;border-radius:14px;padding:14px 18px;background:#00d15f;color:#03231a;font-weight:500}
+.news.none{background:transparent;border:1px dashed #1f6b4a;color:#b9d8c6;font-weight:400}
+.news ul{margin:6px 0 0;padding-left:20px}
+</style>
+<header class="band top"><div class="wrap">
+ <div class="hd"><img alt="Veeam" src="data:image/png;base64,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">
+  <div><h1>Нови версии на Veeam</h1><p>Veeam Backup &amp; Replication (KB2680) и Veeam Backup for Microsoft 365 (KB4106) – директни линкове от CDN</p></div></div>
+ <div class="status"><span class="pill">Последна проверка: <b id="lc"></b></span><span class="pill">Автоматична проверка: всеки понеделник, 09:56</span></div>
+ <div id="news" class="news none"></div>
+</div></header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.card .k{color:var(--mute);font-size:14px}
+.card h2{font-size:clamp(34px,5vw,52px);color:var(--g2)}
+.card .lbl{font-weight:600}
+.cmd{display:block;background:light-dark(#eef4f0,#06100b);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--g);background:var(--g);color:#fff;font-weight:600}
+.btn.ghost{background:transparent;color:var(--g2)}
+.btn.ok{background:#0b5f33;border-color:#0b5f33}
+.dl{font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+</style>
+<section class="band"><div class="wrap cards" id="latest"></div></section>
+
+<style>
+.list h2{font-size:28px;margin-bottom:6px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tools input{flex:1 1 240px;min-height:44px;font-size:16px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.tab{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600}
+.tab[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+td .btn{min-height:34px;padding:0 12px;font-size:13px}
+.new{background:var(--hot);color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+</style>
+<section class="band list" style="padding-top:0"><div class="wrap">
+ <h2>Всички известни билдове</h2>
+ <div class="tools"><button class="tab" id="t-vbr" aria-pressed="true">VBR</button><button class="tab" id="t-vbo" aria-pressed="false">VB365 / VBO</button><input id="q" type="search" placeholder="Търси по версия или билд, напр. 12.3 или 8.6.0"></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Версия</th><th>Билд</th><th>Размер</th><th>Файл</th><th>curl</th></tr></thead><tbody id="tb"></tbody></table></div>
+ <p class="note">Командата е за PowerShell / CMD: <code>curl.exe -L -C - --fail -o "файл" "URL"</code> – <code>-C -</code> продължава прекъснато изтегляне, затова е подходяща за ISO файлове от 15–20 GB. Линковете са директни от CDN на Veeam (без вход). VBR ISO имената носят дата на build-а, която обикновено е няколко дни преди датата в KB2680.</p>
+</div></section>
+
+<script id="veeam-data" type="application/json">
+{
+ "lastCheck": "2026-12-11",
+ "lastResult": "Начално състояние – данни от VBR-found.csv, VB365-found.csv и VBO-URLs.txt.",
+ "new": [],
+ "vbr": [
+  {
+   "label": "13.2",
+   "build": "13.2.0.193",
+   "gb": 18.18,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.2.0.193_20261126.iso"
+  },
+  {
+   "label": "13.1.2",
+   "build": "13.1.2.57",
+   "gb": 18.94,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261023.iso"
+  },
+  {
+   "label": "13.1.1",
+   "build": "13.1.1.18",
+   "gb": 21.17,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.1.18_20260812.iso"
+  },
+  {
+   "label": "13.1",
+   "build": "13.1.0.411",
+   "gb": 17.81,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.0.411_20260723.iso"
+  },
+  {
+   "label": "13.0.3",
+   "build": "13.0.3.63",
+   "gb": 18.24,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.3.63_20260814.iso"
+  },
+  {
+   "label": "13.0.2",
+   "build": "13.0.2.29",
+   "gb": 17.88,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.2.29_20260522.iso"
+  },
+  {
+   "label": "13.0.1 P2",
+   "build": "13.0.1.2067",
+   "gb": 19.58,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.2067_20260310.iso"
+  },
+  {
+   "label": "13.0.1 P1",
+   "build": "13.0.1.1071",
+   "gb": 18.77,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.1071_20251217.iso"
+  },
+  {
+   "label": "13.0.1",
+   "build": "13.0.1.180",
+   "gb": 16.56,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.180_20251114.iso"
+  },
+  {
+   "label": "13 Appliance",
+   "build": "13.0.0.4967",
+   "gb": 11.84,
+   "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.0.0.4967_20250822.iso"
+  },
+  {
+   "label": "12.3.2 P4",
+   "build": "12.3.2.4934",
+   "gb": 14.75,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918.iso"
+  },
+  {
+   "label": "12.3.2 P3",
+   "build": "12.3.2.4854",
+   "gb": 14.75,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4854_20260605.iso"
+  },
+  {
+   "label": "12.3.2 P2",
+   "build": "12.3.2.4465",
+   "gb": 14.75,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso"
+  },
+  {
+   "label": "12.3.2 P1",
+   "build": "12.3.2.4165",
+   "gb": 13.55,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4165_20251014.iso"
+  },
+  {
+   "label": "12.3.2",
+   "build": "12.3.2.3617",
+   "gb": 12.89,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.3617_20250610.iso"
+  },
+  {
+   "label": "12.3.1",
+   "build": "12.3.1.1139",
+   "gb": 12.98,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.1.1139_20250315.iso"
+  },
+  {
+   "label": "12.3",
+   "build": "12.3.0.310",
+   "gb": 12.71,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.0.310_20241201.iso"
+  },
+  {
+   "label": "12.2",
+   "build": "12.2.0.334",
+   "gb": 11.54,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.2.0.334_20240824.iso"
+  },
+  {
+   "label": "12.1.2",
+   "build": "12.1.2.172",
+   "gb": 9.13,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.2.172_20240515.iso"
+  },
+  {
+   "label": "12.1.1",
+   "build": "12.1.1.56",
+   "gb": 8.83,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.1.56_20240116.iso"
+  },
+  {
+   "label": "12.1",
+   "build": "12.1.0.2131",
+   "gb": 8.82,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.0.2131_20231205.iso"
+  },
+  {
+   "label": "12 P20230718",
+   "build": "12.0.0.1420",
+   "gb": 12.22,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_P20230718.iso"
+  },
+  {
+   "label": "12 P20230412",
+   "build": "12.0.0.1420",
+   "gb": 12.78,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230413.iso"
+  },
+  {
+   "label": "12 P20230223",
+   "build": "12.0.0.1420",
+   "gb": 9.29,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230223.iso"
+  },
+  {
+   "label": "12 GA",
+   "build": "12.0.0.1420",
+   "gb": 9.17,
+   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230209.iso"
+  }
+ ],
+ "vb365": [
+  {
+   "label": "8.7.2.7",
+   "build": "8.7.2.7",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso"
+  },
+  {
+   "label": "8.6.0.5021",
+   "build": "8.6.0.5021",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso"
+  },
+  {
+   "label": "8.6.0.5011",
+   "build": "8.6.0.5011",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5011.iso"
+  },
+  {
+   "label": "8.5.0.1014",
+   "build": "8.5.0.1014",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.5.0.1014.iso"
+  },
+  {
+   "label": "8.4.0.1457",
+   "build": "8.4.0.1457",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.4.0.1457.iso"
+  },
+  {
+   "label": "8.3.0.2201",
+   "build": "8.3.0.2201",
+   "gb": null,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.3.0.2201.iso"
+  },
+  {
+   "label": "8.2.0.2202",
+   "build": "8.2.0.2202",
+   "gb": 1.57,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2202.iso"
+  },
+  {
+   "label": "8.2.0.2008",
+   "build": "8.2.0.2008",
+   "gb": 1.57,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2008.iso"
+  },
+  {
+   "label": "8.1.0.305",
+   "build": "8.1.0.305",
+   "gb": 1.45,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.1.0.305.iso"
+  },
+  {
+   "label": "8.0.3.1044",
+   "build": "8.0.3.1044",
+   "gb": 1.55,
+   "url": "https://download2.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.3.1044.iso"
+  },
+  {
+   "label": "8.0.2.159",
+   "build": "8.0.2.159",
+   "gb": 1.49,
+   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.2.159.iso"
+  },
+  {
+   "label": "7.1.0.1301",
+   "build": "7.1.0.1301",
+   "gb": 0.24,
+   "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.1.0.1301.iso"
+  },
+  {
+   "label": "7.0.0.2911",
+   "build": "7.0.0.2911",
+   "gb": 0.2,
+   "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.0.0.2911.iso"
+  },
+  {
+   "label": "6.1.0.222",
+   "build": "6.1.0.222",
+   "gb": 0.18,
+   "url": "https://download5.veeam.com/VBO/v6/VeeamBackupMicrosoft365_6.1.0.222.iso"
+  },
+  {
+   "label": "5.0.3.1033",
+   "build": "5.0.3.1033",
+   "gb": 0.05,
+   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.3.1033.zip"
+  },
+  {
+   "label": "5.0.2.22",
+   "build": "5.0.2.22",
+   "gb": 0.05,
+   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.2.22.zip"
+  },
+  {
+   "label": "5.0.1.225",
+   "build": "5.0.1.225",
+   "gb": 0.05,
+   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.1.225.zip"
+  },
+  {
+   "label": "4.0.1.531",
+   "build": "4.0.1.531",
+   "gb": 0.03,
+   "url": "https://download5.veeam.com/VBO/v4/VeeamBackupOffice365_4.0.1.531.zip"
+  },
+  {
+   "label": "3.0.0.422",
+   "build": "3.0.0.422",
+   "gb": 0.03,
+   "url": "https://download5.veeam.com/VBO/v3/VeeamBackupOffice365_3.0.0.422.zip"
+  },
+  {
+   "label": "1.5.0.1099",
+   "build": "1.5.0.1099",
+   "gb": 0.01,
+   "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.5.0.1099.zip"
+  },
+  {
+   "label": "1.0.0.860",
+   "build": "1.0.0.860",
+   "gb": 0.01,
+   "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.0.0.860.zip"
+  }
+ ]
+}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('veeam-data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const file=u=>decodeURIComponent(u.split('/').pop());
+const curl=u=>`curl.exe -L -C - --fail -o "${file(u)}" "${u}"`;
+const gb=g=>g==null?'—':g.toFixed(2).replace('.',',')+' GB';
+const isNew=b=>(D.new||[]).some(n=>n.build===b);
+const fmt=d=>{const [y,m,dd]=String(d).split('-');return dd?`${dd}.${m}.${y}`:d};
+const copy=(btn,txt)=>{const done=()=>{const t=btn.textContent;btn.textContent='Копирано';btn.classList.add('ok');setTimeout(()=>{btn.textContent=t;btn.classList.remove('ok')},1500)};
+ try{navigator.clipboard.writeText(txt).then(done,()=>fallback(txt,done))}catch(e){fallback(txt,done)}};
+const fallback=(txt,done)=>{const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()};
+
+document.getElementById('lc').textContent=fmt(D.lastCheck);
+const nw=document.getElementById('news');
+if((D.new||[]).length){nw.className='news';nw.innerHTML='Нова версия при последната проверка:<ul>'+D.new.map(n=>`<li>${esc(n.product)} ${esc(n.label||n.build)} (${esc(n.build)})</li>`).join('')+'</ul>'}
+else nw.textContent=D.lastResult||'Няма нови версии при последната проверка.';
+
+const card=(name,kb,x)=>`<article class="card"><div class="k">${esc(name)} · последна версия · ${esc(kb)}${isNew(x.build)?'<span class="new">НОВА</span>':''}</div>
+ <h2>${esc(x.build)}</h2><div class="lbl">${esc(x.label)} · ${gb(x.gb)}</div>
+ <a class="dl" href="${esc(x.url)}">${esc(file(x.url))}</a>
+ <code class="cmd">${esc(curl(x.url))}</code>
+ <div class="row"><button class="btn" data-c="${esc(curl(x.url))}">Копирай curl</button><button class="btn ghost" data-c="${esc(x.url)}">Копирай линка</button></div></article>`;
+document.getElementById('latest').innerHTML=card('Veeam Backup & Replication','KB2680',D.vbr[0])+card('Veeam Backup for Microsoft 365','KB4106',D.vb365[0]);
+
+let cur='vbr';
+const render=()=>{const q=document.getElementById('q').value.trim().toLowerCase();
+ const rows=D[cur==='vbr'?'vbr':'vb365'].filter(x=>!q||(x.label+' '+x.build).toLowerCase().includes(q));
+ document.getElementById('tb').innerHTML=rows.length?rows.map(x=>`<tr><td>${esc(x.label)}${isNew(x.build)?'<span class="new">НОВА</span>':''}</td><td><code>${esc(x.build)}</code></td><td class="n">${gb(x.gb)}</td><td><a href="${esc(x.url)}">${esc(file(x.url))}</a></td><td><button class="btn" data-c="${esc(curl(x.url))}">Копирай</button></td></tr>`).join(''):'<tr><td colspan="5">Няма съвпадения.</td></tr>'};
+const setTab=t=>{cur=t;document.getElementById('t-vbr').setAttribute('aria-pressed',t==='vbr');document.getElementById('t-vbo').setAttribute('aria-pressed',t==='vbo');render();try{localStorage.setItem('veeam-tab',t)}catch(e){}};
+document.getElementById('t-vbr').onclick=()=>setTab('vbr');document.getElementById('t-vbo').onclick=()=>setTab('vbo');
+document.getElementById('q').oninput=render;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)copy(b,b.dataset.c)});
+let t='vbr';try{t=localStorage.getItem('veeam-tab')||'vbr'}catch(e){}
+setTab(t);
+}
+</script>
+</body></html>

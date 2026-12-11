@@ -1,0 +1,15 @@
+# Downloaded Veeam installers / archives
+*.iso
+*.zip
+
+# Script runtime state and logs
+veeam-builds.json
+veeam-check.log
+*.log
+*.tmp
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/

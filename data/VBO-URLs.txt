@@ -1,0 +1,31 @@
+cls; Set-ExecutionPolicy Bypass -Scope Process; .\Download-VB365.ps1 -CheckOnly
+
+***
+
+curl.exe -L -C - -o ".\VeeamBackupMicrosoft365_8.7.2.7.iso" "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso"
+
+***
+
+https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.1.0.1301.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.2.159.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.3.1044.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.1.0.305.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2008.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2202.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.3.0.2201.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.4.0.1457.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.5.0.1014.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5011.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso
+
+https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso
