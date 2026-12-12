@@ -27,6 +27,7 @@ button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:fo
 <style>
 .top{background:#00463c;color:#fff;background:linear-gradient(135deg,#003d2a,#00241a 70%)}
 .hd{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hd>div{flex:1 1 320px}
 .hd img{width:88px;height:88px;border-radius:18px;flex:none}
 .hd h1{font-size:clamp(30px,5vw,48px)}
 .hd p{margin:6px 0 0;color:#b9d8c6}
@@ -40,17 +41,17 @@ button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:fo
 <header class="band top"><div class="wrap">
  <div class="hd"><img alt="Veeam" src="data:image/png;base64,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">
   <div><h1>Нови версии на Veeam</h1><p>Veeam Backup &amp; Replication (KB2680), Veeam Backup for Microsoft 365 (KB4106) и Veeam Agent for Microsoft Windows (KB2683) – директни линкове от CDN</p></div></div>
- <div class="status"><span class="pill">Последна проверка: <b id="lc"></b></span><span class="pill">Автоматична проверка: всеки понеделник, 09:56</span></div>
+ <div class="status"><span class="pill">Последна проверка: <b id="lc"></b></span><span class="pill">Общо: <b id="tot"></b></span><span class="pill">Автоматична проверка: всеки понеделник, 09:56</span></div>
  <div id="news" class="news none"></div>
 </div></header>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;align-items:stretch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:12px}
 .card .k{color:var(--mute);font-size:14px}
 .card h2{font-size:clamp(28px,3.6vw,44px);color:var(--g2)}
 .card .lbl{font-weight:600}
-.cmd{display:block;background:light-dark(#eef4f0,#06100b);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.cmd{display:flex;align-items:center;height:100%;background:light-dark(#eef4f0,#06100b);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .btn{min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--g);background:var(--g);color:#fff;font-weight:600}
 .btn.ghost{background:transparent;color:var(--g2)}
@@ -63,8 +64,10 @@ button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:fo
 .list h2{font-size:28px;margin-bottom:6px}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .tools input{flex:1 1 240px;min-height:44px;font-size:16px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
-.tab{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600}
+.tab{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600;display:inline-flex;align-items:center;gap:8px}
 .tab[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.tab .cnt{font-size:12px;font-weight:600;padding:2px 7px;border-radius:999px;background:light-dark(#e6efe9,#173325);color:var(--mute)}
+.tab[aria-pressed=true] .cnt{background:rgba(255,255,255,.22);color:#fff}
 table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:13px;color:var(--mute);font-weight:600}
@@ -75,604 +78,701 @@ td .btn{min-height:34px;padding:0 12px;font-size:13px}
 </style>
 <section class="band list" style="padding-top:0"><div class="wrap">
  <h2>Всички известни билдове</h2>
- <div class="tools"><button class="tab" id="t-vbr" aria-pressed="true">VBR</button><button class="tab" id="t-vbo" aria-pressed="false">VB365 / VBO</button><button class="tab" id="t-vaw" aria-pressed="false">VAW</button><input id="q" type="search" placeholder="Търси по версия или билд, напр. 13.2, 8.6.0 или 6.3"></div>
- <div class="scroll"><table class="stack"><thead><tr><th>Версия</th><th>Билд</th><th>Размер</th><th>Файл</th><th>curl</th></tr></thead><tbody id="tb"></tbody></table></div>
+ <div class="tools"><button class="tab" id="t-vbr" aria-pressed="true">VBR <span class="cnt" id="c-vbr"></span></button><button class="tab" id="t-vbo" aria-pressed="false">VB365 / VBO <span class="cnt" id="c-vbo"></span></button><button class="tab" id="t-vaw" aria-pressed="false">VAW <span class="cnt" id="c-vaw"></span></button><input id="q" type="search" placeholder="Търси по версия, билд или дата, напр. 13.2, 8.6.0 или 2026"></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Версия</th><th>Билд</th><th>Дата</th><th>Размер</th><th>Файл</th><th>curl</th></tr></thead><tbody id="tb"></tbody></table></div>
  <p class="note">Командата е за PowerShell / CMD: <code>curl.exe -L -C - --fail -o "файл" "URL"</code> – <code>-C -</code> продължава прекъснато изтегляне, затова е подходяща за ISO файлове от 15–20 GB. Линковете са директни от CDN на Veeam (без вход). VBR ISO имената носят дата на build-а, която обикновено е няколко дни преди датата в KB2680.</p>
 </div></section>
 
 <script id="veeam-data" type="application/json">
 {
- "lastCheck": "2026-12-12",
- "lastResult": "Начално състояние – данни от VBR-found.csv, VB365-found.csv, VBO-URLs.txt и VAW-found.csv.",
- "new": [],
- "vbr": [
-  {
-   "label": "13.2",
-   "build": "13.2.0.193",
-   "gb": 18.18,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.2.0.193_20261126.iso"
-  },
-  {
-   "label": "13.1.2",
-   "build": "13.1.2.57",
-   "gb": 18.94,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261023.iso"
-  },
-  {
-   "label": "13.1.1",
-   "build": "13.1.1.18",
-   "gb": 21.17,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.1.18_20260812.iso"
-  },
-  {
-   "label": "13.1",
-   "build": "13.1.0.411",
-   "gb": 17.81,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.0.411_20260723.iso"
-  },
-  {
-   "label": "13.0.3",
-   "build": "13.0.3.63",
-   "gb": 18.24,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.3.63_20260814.iso"
-  },
-  {
-   "label": "13.0.2",
-   "build": "13.0.2.29",
-   "gb": 17.88,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.2.29_20260522.iso"
-  },
-  {
-   "label": "13.0.1 P2",
-   "build": "13.0.1.2067",
-   "gb": 19.58,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.2067_20260310.iso"
-  },
-  {
-   "label": "13.0.1 P1",
-   "build": "13.0.1.1071",
-   "gb": 18.77,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.1071_20251217.iso"
-  },
-  {
-   "label": "13.0.1",
-   "build": "13.0.1.180",
-   "gb": 16.56,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.180_20251114.iso"
-  },
-  {
-   "label": "13 Appliance",
-   "build": "13.0.0.4967",
-   "gb": 11.84,
-   "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.0.0.4967_20250822.iso"
-  },
-  {
-   "label": "12.3.2 P4",
-   "build": "12.3.2.4934",
-   "gb": 14.75,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918.iso"
-  },
-  {
-   "label": "12.3.2 P3",
-   "build": "12.3.2.4854",
-   "gb": 14.75,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4854_20260605.iso"
-  },
-  {
-   "label": "12.3.2 P2",
-   "build": "12.3.2.4465",
-   "gb": 14.75,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso"
-  },
-  {
-   "label": "12.3.2 P1",
-   "build": "12.3.2.4165",
-   "gb": 13.55,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4165_20251014.iso"
-  },
-  {
-   "label": "12.3.2",
-   "build": "12.3.2.3617",
-   "gb": 12.89,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.3617_20250610.iso"
-  },
-  {
-   "label": "12.3.1",
-   "build": "12.3.1.1139",
-   "gb": 12.98,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.1.1139_20250315.iso"
-  },
-  {
-   "label": "12.3",
-   "build": "12.3.0.310",
-   "gb": 12.71,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.0.310_20241201.iso"
-  },
-  {
-   "label": "12.2",
-   "build": "12.2.0.334",
-   "gb": 11.54,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.2.0.334_20240824.iso"
-  },
-  {
-   "label": "12.1.2",
-   "build": "12.1.2.172",
-   "gb": 9.13,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.2.172_20240515.iso"
-  },
-  {
-   "label": "12.1.1",
-   "build": "12.1.1.56",
-   "gb": 8.83,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.1.56_20240116.iso"
-  },
-  {
-   "label": "12.1",
-   "build": "12.1.0.2131",
-   "gb": 8.82,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.0.2131_20231205.iso"
-  },
-  {
-   "label": "12 P20230718",
-   "build": "12.0.0.1420",
-   "gb": 12.22,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_P20230718.iso"
-  },
-  {
-   "label": "12 P20230412",
-   "build": "12.0.0.1420",
-   "gb": 12.78,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230413.iso"
-  },
-  {
-   "label": "12 P20230223",
-   "build": "12.0.0.1420",
-   "gb": 9.29,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230223.iso"
-  },
-  {
-   "label": "12 GA",
-   "build": "12.0.0.1420",
-   "gb": 9.17,
-   "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230209.iso"
-  },
-  {
-   "label": "11a P20240304",
-   "build": "11.0.1.1261",
-   "gb": 10.2,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20240306.iso"
-  },
-  {
-   "label": "11a P20230227",
-   "build": "11.0.1.1261",
-   "gb": 9.53,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20230227.iso"
-  },
-  {
-   "label": "11a P20220302",
-   "build": "11.0.1.1261",
-   "gb": 9.51,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20220302.iso"
-  },
-  {
-   "label": "11a P20211211",
-   "build": "11.0.1.1261",
-   "gb": 9.49,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211211.iso"
-  },
-  {
-   "label": "11a P20211123",
-   "build": "11.0.1.1261",
-   "gb": 7.38,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211123.iso"
-  },
-  {
-   "label": "11a GA",
-   "build": "11.0.1.1261",
-   "gb": 7.1,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211005.iso"
-  },
-  {
-   "label": "11 P20210525",
-   "build": "11.0.0.837",
-   "gb": 6.72,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210525.iso"
-  },
-  {
-   "label": "11 P20210507",
-   "build": "11.0.0.837",
-   "gb": 6.71,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210507.iso"
-  },
-  {
-   "label": "11 P20210401",
-   "build": "11.0.0.837",
-   "gb": 6.45,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210401.iso"
-  },
-  {
-   "label": "11 P20210324",
-   "build": "11.0.0.837",
-   "gb": 6.45,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210324.iso"
-  },
-  {
-   "label": "11 P20210319",
-   "build": "11.0.0.837",
-   "gb": 6.43,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210319.iso"
-  },
-  {
-   "label": "11 GA",
-   "build": "11.0.0.837",
-   "gb": 6.27,
-   "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210220.iso"
-  },
-  {
-   "label": "10a P20220304",
-   "build": "10.0.1.4854",
-   "gb": 4.89,
-   "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20220304.iso"
-  },
-  {
-   "label": "10a CU20210609",
-   "build": "10.0.1.4854",
-   "gb": 4.63,
-   "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20210609.iso"
-  },
-  {
-   "label": "10a CU20201202",
-   "build": "10.0.1.4854",
-   "gb": 4.58,
-   "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20201202.iso"
-  },
-  {
-   "label": "10a GA",
-   "build": "10.0.1.4854",
-   "gb": 3.69,
-   "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20200723.iso"
-  },
-  {
-   "label": "9.5 U4a",
-   "build": "9.5.4.2753",
-   "gb": 4.85,
-   "url": "https://download2.veeam.com/VBR/v9/VeeamBackup&Replication_9.5.4.2753.Update4a.iso"
-  },
-  {
-   "label": "9.5 U4",
-   "build": "9.5.4.2615",
-   "gb": 3.35,
-   "url": "https://download2.veeam.com/VBR/v9/VeeamBackup&Replication_9.5.4.2615.Update4.iso"
-  }
- ],
- "vb365": [
-  {
-   "label": "8.7.2.7",
-   "build": "8.7.2.7",
-   "gb": 1.59,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso"
-  },
-  {
-   "label": "8.6.0.5021",
-   "build": "8.6.0.5021",
-   "gb": 1.65,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso"
-  },
-  {
-   "label": "8.6.0.5011",
-   "build": "8.6.0.5011",
-   "gb": 1.65,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5011.iso"
-  },
-  {
-   "label": "8.5.0.1014",
-   "build": "8.5.0.1014",
-   "gb": 1.61,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.5.0.1014.iso"
-  },
-  {
-   "label": "8.4.0.1457",
-   "build": "8.4.0.1457",
-   "gb": 1.95,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.4.0.1457.iso"
-  },
-  {
-   "label": "8.3.0.2201",
-   "build": "8.3.0.2201",
-   "gb": 1.58,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.3.0.2201.iso"
-  },
-  {
-   "label": "8.2.0.2202",
-   "build": "8.2.0.2202",
-   "gb": 1.57,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2202.iso"
-  },
-  {
-   "label": "8.2.0.2008",
-   "build": "8.2.0.2008",
-   "gb": 1.57,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2008.iso"
-  },
-  {
-   "label": "8.1.0.305",
-   "build": "8.1.0.305",
-   "gb": 1.45,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.1.0.305.iso"
-  },
-  {
-   "label": "8.0.3.1044",
-   "build": "8.0.3.1044",
-   "gb": 1.55,
-   "url": "https://download2.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.3.1044.iso"
-  },
-  {
-   "label": "8.0.2.159",
-   "build": "8.0.2.159",
-   "gb": 1.49,
-   "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.2.159.iso"
-  },
-  {
-   "label": "7.1.0.1301",
-   "build": "7.1.0.1301",
-   "gb": 0.24,
-   "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.1.0.1301.iso"
-  },
-  {
-   "label": "7.0.0.2911",
-   "build": "7.0.0.2911",
-   "gb": 0.2,
-   "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.0.0.2911.iso"
-  },
-  {
-   "label": "6.1.0.222",
-   "build": "6.1.0.222",
-   "gb": 0.18,
-   "url": "https://download5.veeam.com/VBO/v6/VeeamBackupMicrosoft365_6.1.0.222.iso"
-  },
-  {
-   "label": "5.0.3.1033",
-   "build": "5.0.3.1033",
-   "gb": 0.05,
-   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.3.1033.zip"
-  },
-  {
-   "label": "5.0.2.22",
-   "build": "5.0.2.22",
-   "gb": 0.05,
-   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.2.22.zip"
-  },
-  {
-   "label": "5.0.1.225",
-   "build": "5.0.1.225",
-   "gb": 0.05,
-   "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.1.225.zip"
-  },
-  {
-   "label": "4.0.1.531",
-   "build": "4.0.1.531",
-   "gb": 0.03,
-   "url": "https://download5.veeam.com/VBO/v4/VeeamBackupOffice365_4.0.1.531.zip"
-  },
-  {
-   "label": "3.0.0.422",
-   "build": "3.0.0.422",
-   "gb": 0.03,
-   "url": "https://download5.veeam.com/VBO/v3/VeeamBackupOffice365_3.0.0.422.zip"
-  },
-  {
-   "label": "1.5.0.1099",
-   "build": "1.5.0.1099",
-   "gb": 0.01,
-   "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.5.0.1099.zip"
-  },
-  {
-   "label": "1.0.0.860",
-   "build": "1.0.0.860",
-   "gb": 0.01,
-   "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.0.0.860.zip"
-  }
- ],
- "vaw": [
-  {
-   "label": "13.2",
-   "build": "13.2.0.151",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.2.0.151.zip"
-  },
-  {
-   "label": "13.1.2",
-   "build": "13.1.2.812",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip"
-  },
-  {
-   "label": "13.1.1",
-   "build": "13.1.1.700",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.1.700.zip"
-  },
-  {
-   "label": "13.1",
-   "build": "13.1.0.544",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.0.544.zip"
-  },
-  {
-   "label": "13.0.4",
-   "build": "13.0.4.1341",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.4.1341.zip"
-  },
-  {
-   "label": "13.0.3",
-   "build": "13.0.3.1220",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.3.1220.zip"
-  },
-  {
-   "label": "13.0.2",
-   "build": "13.0.2.1102",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.2.1102.zip"
-  },
-  {
-   "label": "13.0.1 P1",
-   "build": "13.0.1.1009",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.1.1009.zip"
-  },
-  {
-   "label": "13.0.1",
-   "build": "13.0.1.120",
-   "gb": 0.17,
-   "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.1.120.zip"
-  },
-  {
-   "label": "6.3.4",
-   "build": "6.3.4.207",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.4.207.zip"
-  },
-  {
-   "label": "6.3.3",
-   "build": "6.3.3.38",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.3.38.zip"
-  },
-  {
-   "label": "6.3.2.1302",
-   "build": "6.3.2.1302",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.2.1302.zip"
-  },
-  {
-   "label": "6.3.2",
-   "build": "6.3.2.1205",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.2.1205.zip"
-  },
-  {
-   "label": "6.3.1",
-   "build": "6.3.1.1074",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.1.1074.zip"
-  },
-  {
-   "label": "6.3",
-   "build": "6.3.0.177",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.0.177.zip"
-  },
-  {
-   "label": "6.2",
-   "build": "6.2.0.121",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.2.0.121.zip"
-  },
-  {
-   "label": "6.1.2",
-   "build": "6.1.2.134",
-   "gb": 0.16,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.1.2.134.zip"
-  },
-  {
-   "label": "6.1",
-   "build": "6.1.0.349",
-   "gb": 0.14,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.1.0.349.zip"
-  },
-  {
-   "label": "6.0.2",
-   "build": "6.0.2.1090",
-   "gb": 0.14,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.0.2.1090.zip"
-  },
-  {
-   "label": "6 GA",
-   "build": "6.0.0.960",
-   "gb": 0.14,
-   "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.0.0.960.zip"
-  },
-  {
-   "label": "5.0.3",
-   "build": "5.0.3.4708",
-   "gb": 0.33,
-   "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.3.4708.zip"
-  },
-  {
-   "label": "5.0.2",
-   "build": "5.0.2.4680",
-   "gb": 0.33,
-   "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.2.4680.zip"
-  },
-  {
-   "label": "5.0.1 GA",
-   "build": "5.0.1.4584",
-   "gb": 0.33,
-   "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.1.4584.zip"
-  },
-  {
-   "label": "5 GA",
-   "build": "5.0.0.4301",
-   "gb": 0.33,
-   "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.0.4301.zip"
-  },
-  {
-   "label": "4.0.2",
-   "build": "4.0.2.2208",
-   "gb": 0.34,
-   "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.2.2208.zip"
-  },
-  {
-   "label": "4.0.1",
-   "build": "4.0.1.2169",
-   "gb": 0.34,
-   "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.1.2169.zip"
-  },
-  {
-   "label": "4",
-   "build": "4.0.0.1811",
-   "gb": 0.34,
-   "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.0.1811.zip"
-  },
-  {
-   "label": "3.0.1",
-   "build": "3.0.1.1039",
-   "gb": 0.27,
-   "url": "https://download2.veeam.com/VAW/v3/VeeamAgentWindows_3.0.1.1039.zip"
-  },
-  {
-   "label": "3",
-   "build": "3.0.0.748",
-   "gb": 0.27,
-   "url": "https://download2.veeam.com/VAW/v3/VeeamAgentWindows_3.0.0.748.zip"
-  },
-  {
-   "label": "2.2",
-   "build": "2.2.0.589",
-   "gb": 0.27,
-   "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.2.0.589.zip"
-  },
-  {
-   "label": "2.1",
-   "build": "2.1.0.423",
-   "gb": 0.27,
-   "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.1.0.423.zip"
-  },
-  {
-   "label": "2.0",
-   "build": "2.0.0.700",
-   "gb": 0.19,
-   "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.0.0.700.zip"
-  },
-  {
-   "label": "1.5",
-   "build": "1.5.0.306",
-   "gb": 0.19,
-   "url": "https://download2.veeam.com/VeeamEndpointBackup_1.5.0.306.zip"
-  }
- ]
+  "lastCheck": "2026-12-12",
+  "lastResult": "Начално състояние – данни от VBR-found.csv, VB365-found.csv, VBO-URLs.txt и VAW-found.csv.",
+  "new": [],
+  "vbr": [
+    {
+      "label": "13.2",
+      "build": "13.2.0.193",
+      "gb": 18.18,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.2.0.193_20261126.iso",
+      "date": "2026-12-01"
+    },
+    {
+      "label": "13.1.2",
+      "build": "13.1.2.57",
+      "gb": 18.94,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.2.57_20261023.iso",
+      "date": "2026-10-27"
+    },
+    {
+      "label": "13.1.1",
+      "build": "13.1.1.18",
+      "gb": 21.17,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.1.18_20260812.iso",
+      "date": "2026-08-13"
+    },
+    {
+      "label": "13.1",
+      "build": "13.1.0.411",
+      "gb": 17.81,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.1.0.411_20260723.iso",
+      "date": "2026-07-29"
+    },
+    {
+      "label": "13.0.3",
+      "build": "13.0.3.63",
+      "gb": 18.24,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.3.63_20260814.iso",
+      "date": "2026-08-25"
+    },
+    {
+      "label": "13.0.2",
+      "build": "13.0.2.29",
+      "gb": 17.88,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.2.29_20260522.iso",
+      "date": "2026-05-27"
+    },
+    {
+      "label": "13.0.1 P2",
+      "build": "13.0.1.2067",
+      "gb": 19.58,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.2067_20260310.iso",
+      "date": "2026-03-12"
+    },
+    {
+      "label": "13.0.1 P1",
+      "build": "13.0.1.1071",
+      "gb": 18.77,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.1071_20251217.iso",
+      "date": "2026-01-06"
+    },
+    {
+      "label": "13.0.1",
+      "build": "13.0.1.180",
+      "gb": 16.56,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamBackup&Replication_13.0.1.180_20251114.iso",
+      "date": "2025-11-19"
+    },
+    {
+      "label": "13 Appliance",
+      "build": "13.0.0.4967",
+      "gb": 11.84,
+      "url": "https://download2.veeam.com/VBR/v13/VeeamSoftwareAppliance_13.0.0.4967_20250822.iso",
+      "date": "2025-09-03"
+    },
+    {
+      "label": "12.3.2 P4",
+      "build": "12.3.2.4934",
+      "gb": 14.75,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4934_20260918.iso",
+      "date": "2026-09-29"
+    },
+    {
+      "label": "12.3.2 P3",
+      "build": "12.3.2.4854",
+      "gb": 14.75,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4854_20260605.iso",
+      "date": "2026-06-09"
+    },
+    {
+      "label": "12.3.2 P2",
+      "build": "12.3.2.4465",
+      "gb": 14.75,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4465_20260307.iso",
+      "date": "2026-03-12"
+    },
+    {
+      "label": "12.3.2 P1",
+      "build": "12.3.2.4165",
+      "gb": 13.55,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.4165_20251014.iso",
+      "date": "2025-10-14"
+    },
+    {
+      "label": "12.3.2",
+      "build": "12.3.2.3617",
+      "gb": 12.89,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.2.3617_20250610.iso",
+      "date": "2025-06-17"
+    },
+    {
+      "label": "12.3.1",
+      "build": "12.3.1.1139",
+      "gb": 12.98,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.1.1139_20250315.iso",
+      "date": "2025-03-19"
+    },
+    {
+      "label": "12.3",
+      "build": "12.3.0.310",
+      "gb": 12.71,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.3.0.310_20241201.iso",
+      "date": "2024-12-03"
+    },
+    {
+      "label": "12.2",
+      "build": "12.2.0.334",
+      "gb": 11.54,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.2.0.334_20240824.iso",
+      "date": "2024-08-28"
+    },
+    {
+      "label": "12.1.2",
+      "build": "12.1.2.172",
+      "gb": 9.13,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.2.172_20240515.iso",
+      "date": "2024-05-21"
+    },
+    {
+      "label": "12.1.1",
+      "build": "12.1.1.56",
+      "gb": 8.83,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.1.56_20240116.iso",
+      "date": "2024-01-17"
+    },
+    {
+      "label": "12.1",
+      "build": "12.1.0.2131",
+      "gb": 8.82,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.1.0.2131_20231205.iso",
+      "date": "2023-12-05"
+    },
+    {
+      "label": "12 P20230718",
+      "build": "12.0.0.1420",
+      "gb": 12.22,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_P20230718.iso",
+      "date": "2023-07-20"
+    },
+    {
+      "label": "12 P20230412",
+      "build": "12.0.0.1420",
+      "gb": 12.78,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230413.iso",
+      "date": "2023-04-14"
+    },
+    {
+      "label": "12 P20230223",
+      "build": "12.0.0.1420",
+      "gb": 9.29,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230223.iso",
+      "date": "2023-03-07"
+    },
+    {
+      "label": "12 GA",
+      "build": "12.0.0.1420",
+      "gb": 9.17,
+      "url": "https://download2.veeam.com/VBR/v12/VeeamBackup&Replication_12.0.0.1420_20230209.iso",
+      "date": "2023-02-14"
+    },
+    {
+      "label": "11a P20240304",
+      "build": "11.0.1.1261",
+      "gb": 10.2,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20240306.iso",
+      "date": "2024-03-07"
+    },
+    {
+      "label": "11a P20230227",
+      "build": "11.0.1.1261",
+      "gb": 9.53,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20230227.iso",
+      "date": "2023-03-07"
+    },
+    {
+      "label": "11a P20220302",
+      "build": "11.0.1.1261",
+      "gb": 9.51,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20220302.iso",
+      "date": "2022-03-12"
+    },
+    {
+      "label": "11a P20211211",
+      "build": "11.0.1.1261",
+      "gb": 9.49,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211211.iso",
+      "date": "2021-12-22"
+    },
+    {
+      "label": "11a P20211123",
+      "build": "11.0.1.1261",
+      "gb": 7.38,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211123.iso",
+      "date": "2021-11-26"
+    },
+    {
+      "label": "11a GA",
+      "build": "11.0.1.1261",
+      "gb": 7.1,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.1.1261_20211005.iso",
+      "date": "2021-10-07"
+    },
+    {
+      "label": "11 P20210525",
+      "build": "11.0.0.837",
+      "gb": 6.72,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210525.iso",
+      "date": "2021-06-05"
+    },
+    {
+      "label": "11 P20210507",
+      "build": "11.0.0.837",
+      "gb": 6.71,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210507.iso",
+      "date": "2021-05-12"
+    },
+    {
+      "label": "11 P20210401",
+      "build": "11.0.0.837",
+      "gb": 6.45,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210401.iso",
+      "date": "2021-04-01"
+    },
+    {
+      "label": "11 P20210324",
+      "build": "11.0.0.837",
+      "gb": 6.45,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210324.iso",
+      "date": "2021-03-24"
+    },
+    {
+      "label": "11 P20210319",
+      "build": "11.0.0.837",
+      "gb": 6.43,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210319.iso",
+      "date": "2021-03-23"
+    },
+    {
+      "label": "11 GA",
+      "build": "11.0.0.837",
+      "gb": 6.27,
+      "url": "https://download2.veeam.com/VBR/v11/VeeamBackup&Replication_11.0.0.837_20210220.iso",
+      "date": "2021-02-24"
+    },
+    {
+      "label": "10a P20220304",
+      "build": "10.0.1.4854",
+      "gb": 4.89,
+      "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20220304.iso",
+      "date": "2022-03-12"
+    },
+    {
+      "label": "10a CU20210609",
+      "build": "10.0.1.4854",
+      "gb": 4.63,
+      "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20210609.iso",
+      "date": "2021-06-10"
+    },
+    {
+      "label": "10a CU20201202",
+      "build": "10.0.1.4854",
+      "gb": 4.58,
+      "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20201202.iso",
+      "date": "2020-12-02"
+    },
+    {
+      "label": "10a GA",
+      "build": "10.0.1.4854",
+      "gb": 3.69,
+      "url": "https://download2.veeam.com/VBR/v10/VeeamBackup&Replication_10.0.1.4854_20200723.iso",
+      "date": "2020-07-30"
+    },
+    {
+      "label": "9.5 U4a",
+      "build": "9.5.4.2753",
+      "gb": 4.85,
+      "url": "https://download2.veeam.com/VBR/v9/VeeamBackup&Replication_9.5.4.2753.Update4a.iso",
+      "date": "2019-03-26"
+    },
+    {
+      "label": "9.5 U4",
+      "build": "9.5.4.2615",
+      "gb": 3.35,
+      "url": "https://download2.veeam.com/VBR/v9/VeeamBackup&Replication_9.5.4.2615.Update4.iso",
+      "date": "2019-01-22"
+    }
+  ],
+  "vb365": [
+    {
+      "label": "8.7.2.7",
+      "build": "8.7.2.7",
+      "gb": 1.59,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.7.2.7.iso",
+      "date": "2026-12-01"
+    },
+    {
+      "label": "8.6.0.5021",
+      "build": "8.6.0.5021",
+      "gb": 1.65,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5021.iso",
+      "date": "2026-11-18"
+    },
+    {
+      "label": "8.6.0.5011",
+      "build": "8.6.0.5011",
+      "gb": 1.65,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.6.0.5011.iso",
+      "date": "2026-10-27"
+    },
+    {
+      "label": "8.5.0.1014",
+      "build": "8.5.0.1014",
+      "gb": 1.61,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.5.0.1014.iso",
+      "date": "2026-06-29"
+    },
+    {
+      "label": "8.4.0.1457",
+      "build": "8.4.0.1457",
+      "gb": 1.95,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.4.0.1457.iso",
+      "date": "2026-04-16"
+    },
+    {
+      "label": "8.3.0.2201",
+      "build": "8.3.0.2201",
+      "gb": 1.58,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.3.0.2201.iso",
+      "date": "2025-12-18"
+    },
+    {
+      "label": "8.2.0.2202",
+      "build": "8.2.0.2202",
+      "gb": 1.57,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2202.iso",
+      "date": "2025-11-06"
+    },
+    {
+      "label": "8.2.0.2008",
+      "build": "8.2.0.2008",
+      "gb": 1.57,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.2.0.2008.iso",
+      "date": "2025-10-23"
+    },
+    {
+      "label": "8.1.0.305",
+      "build": "8.1.0.305",
+      "gb": 1.45,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.1.0.305.iso",
+      "date": "2025-01-23"
+    },
+    {
+      "label": "8.0.3.1044",
+      "build": "8.0.3.1044",
+      "gb": 1.55,
+      "url": "https://download2.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.3.1044.iso",
+      "date": "2024-10-08"
+    },
+    {
+      "label": "8.0.2.159",
+      "build": "8.0.2.159",
+      "gb": 1.49,
+      "url": "https://download5.veeam.com/VBO/v8/VeeamBackupMicrosoft365_8.0.2.159.iso",
+      "date": "2024-09-03"
+    },
+    {
+      "label": "7.1.0.1301",
+      "build": "7.1.0.1301",
+      "gb": 0.24,
+      "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.1.0.1301.iso",
+      "date": "2023-12-05"
+    },
+    {
+      "label": "7.0.0.2911",
+      "build": "7.0.0.2911",
+      "gb": 0.2,
+      "url": "https://download5.veeam.com/VBO/v7/VeeamBackupMicrosoft365_7.0.0.2911.iso",
+      "date": "2023-02-28"
+    },
+    {
+      "label": "6.1.0.222",
+      "build": "6.1.0.222",
+      "gb": 0.18,
+      "url": "https://download5.veeam.com/VBO/v6/VeeamBackupMicrosoft365_6.1.0.222.iso",
+      "date": "2022-08-10"
+    },
+    {
+      "label": "5.0.3.1033",
+      "build": "5.0.3.1033",
+      "gb": 0.05,
+      "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.3.1033.zip",
+      "date": "2021-09-22"
+    },
+    {
+      "label": "5.0.2.22",
+      "build": "5.0.2.22",
+      "gb": 0.05,
+      "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.2.22.zip",
+      "date": "2021-06-28"
+    },
+    {
+      "label": "5.0.1.225",
+      "build": "5.0.1.225",
+      "gb": 0.05,
+      "url": "https://download5.veeam.com/VBO/v5/VeeamBackupOffice365_5.0.1.225.zip",
+      "date": "2021-04-12"
+    },
+    {
+      "label": "4.0.1.531",
+      "build": "4.0.1.531",
+      "gb": 0.03,
+      "url": "https://download5.veeam.com/VBO/v4/VeeamBackupOffice365_4.0.1.531.zip",
+      "date": "2020-06-16"
+    },
+    {
+      "label": "3.0.0.422",
+      "build": "3.0.0.422",
+      "gb": 0.03,
+      "url": "https://download5.veeam.com/VBO/v3/VeeamBackupOffice365_3.0.0.422.zip",
+      "date": "2019-04-02"
+    },
+    {
+      "label": "1.5.0.1099",
+      "build": "1.5.0.1099",
+      "gb": 0.01,
+      "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.5.0.1099.zip",
+      "date": "2017-10-03"
+    },
+    {
+      "label": "1.0.0.860",
+      "build": "1.0.0.860",
+      "gb": 0.01,
+      "url": "https://download5.veeam.com/VBO/v1/VeeamBackupOffice365_1.0.0.860.zip",
+      "date": "2016-11-29"
+    }
+  ],
+  "vaw": [
+    {
+      "label": "13.2",
+      "build": "13.2.0.151",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.2.0.151.zip",
+      "date": "2026-12-01"
+    },
+    {
+      "label": "13.1.2",
+      "build": "13.1.2.812",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.2.812.zip",
+      "date": "2026-10-27"
+    },
+    {
+      "label": "13.1.1",
+      "build": "13.1.1.700",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.1.700.zip",
+      "date": "2026-08-13"
+    },
+    {
+      "label": "13.1",
+      "build": "13.1.0.544",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.1.0.544.zip",
+      "date": "2026-07-29"
+    },
+    {
+      "label": "13.0.4",
+      "build": "13.0.4.1341",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.4.1341.zip",
+      "date": "2026-08-25"
+    },
+    {
+      "label": "13.0.3",
+      "build": "13.0.3.1220",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.3.1220.zip",
+      "date": "2026-05-27"
+    },
+    {
+      "label": "13.0.2",
+      "build": "13.0.2.1102",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.2.1102.zip",
+      "date": "2026-03-12"
+    },
+    {
+      "label": "13.0.1 P1",
+      "build": "13.0.1.1009",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.1.1009.zip",
+      "date": "2026-01-06"
+    },
+    {
+      "label": "13.0.1",
+      "build": "13.0.1.120",
+      "gb": 0.17,
+      "url": "https://download2.veeam.com/VAW/v13/VeeamAgentWindows_13.0.1.120.zip",
+      "date": "2025-11-19"
+    },
+    {
+      "label": "6.3.4",
+      "build": "6.3.4.207",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.4.207.zip",
+      "date": "2026-10-06"
+    },
+    {
+      "label": "6.3.3",
+      "build": "6.3.3.38",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.3.38.zip",
+      "date": "2026-03-12"
+    },
+    {
+      "label": "6.3.2.1302",
+      "build": "6.3.2.1302",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.2.1302.zip",
+      "date": "2025-10-14"
+    },
+    {
+      "label": "6.3.2",
+      "build": "6.3.2.1205",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.2.1205.zip",
+      "date": "2025-06-17"
+    },
+    {
+      "label": "6.3.1",
+      "build": "6.3.1.1074",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.1.1074.zip",
+      "date": "2025-03-19"
+    },
+    {
+      "label": "6.3",
+      "build": "6.3.0.177",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.3.0.177.zip",
+      "date": "2024-12-03"
+    },
+    {
+      "label": "6.2",
+      "build": "6.2.0.121",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.2.0.121.zip",
+      "date": "2024-08-28"
+    },
+    {
+      "label": "6.1.2",
+      "build": "6.1.2.134",
+      "gb": 0.16,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.1.2.134.zip",
+      "date": "2024-05-21"
+    },
+    {
+      "label": "6.1",
+      "build": "6.1.0.349",
+      "gb": 0.14,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.1.0.349.zip",
+      "date": "2023-12-05"
+    },
+    {
+      "label": "6.0.2",
+      "build": "6.0.2.1090",
+      "gb": 0.14,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.0.2.1090.zip",
+      "date": "2023-04-13"
+    },
+    {
+      "label": "6 GA",
+      "build": "6.0.0.960",
+      "gb": 0.14,
+      "url": "https://download2.veeam.com/VAW/v6/VeeamAgentWindows_6.0.0.960.zip",
+      "date": "2023-02-14"
+    },
+    {
+      "label": "5.0.3",
+      "build": "5.0.3.4708",
+      "gb": 0.33,
+      "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.3.4708.zip",
+      "date": "2022-03-12"
+    },
+    {
+      "label": "5.0.2",
+      "build": "5.0.2.4680",
+      "gb": 0.33,
+      "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.2.4680.zip",
+      "date": "2021-12-22"
+    },
+    {
+      "label": "5.0.1 GA",
+      "build": "5.0.1.4584",
+      "gb": 0.33,
+      "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.1.4584.zip",
+      "date": "2021-10-07"
+    },
+    {
+      "label": "5 GA",
+      "build": "5.0.0.4301",
+      "gb": 0.33,
+      "url": "https://download2.veeam.com/VAW/v5/VeeamAgentWindows_5.0.0.4301.zip",
+      "date": "2021-02-24"
+    },
+    {
+      "label": "4.0.2",
+      "build": "4.0.2.2208",
+      "gb": 0.34,
+      "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.2.2208.zip",
+      "date": "2022-03-12"
+    },
+    {
+      "label": "4.0.1",
+      "build": "4.0.1.2169",
+      "gb": 0.34,
+      "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.1.2169.zip",
+      "date": "2020-08-04"
+    },
+    {
+      "label": "4",
+      "build": "4.0.0.1811",
+      "gb": 0.34,
+      "url": "https://download2.veeam.com/VAW/v4/VeeamAgentWindows_4.0.0.1811.zip",
+      "date": "2020-02-18"
+    },
+    {
+      "label": "3.0.1",
+      "build": "3.0.1.1039",
+      "gb": 0.27,
+      "url": "https://download2.veeam.com/VAW/v3/VeeamAgentWindows_3.0.1.1039.zip",
+      "date": "2019-03-26"
+    },
+    {
+      "label": "3",
+      "build": "3.0.0.748",
+      "gb": 0.27,
+      "url": "https://download2.veeam.com/VAW/v3/VeeamAgentWindows_3.0.0.748.zip",
+      "date": "2019-01-22"
+    },
+    {
+      "label": "2.2",
+      "build": "2.2.0.589",
+      "gb": 0.27,
+      "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.2.0.589.zip",
+      "date": "2018-07-03"
+    },
+    {
+      "label": "2.1",
+      "build": "2.1.0.423",
+      "gb": 0.27,
+      "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.1.0.423.zip",
+      "date": "2017-12-19"
+    },
+    {
+      "label": "2.0",
+      "build": "2.0.0.700",
+      "gb": 0.19,
+      "url": "https://download2.veeam.com/VAW/v2/VeeamAgentWindows_2.0.0.700.zip",
+      "date": "2017-05-11"
+    },
+    {
+      "label": "1.5",
+      "build": "1.5.0.306",
+      "gb": 0.19,
+      "url": "https://download2.veeam.com/VeeamEndpointBackup_1.5.0.306.zip",
+      "date": "2016-03-17"
+    }
+  ]
 }
 </script>
 <script>
@@ -689,12 +789,16 @@ const copy=(btn,txt)=>{const done=()=>{const t=btn.textContent;btn.textContent='
 const fallback=(txt,done)=>{const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()};
 
 document.getElementById('lc').textContent=fmt(D.lastCheck);
+document.getElementById('tot').textContent=(D.vbr.length+D.vb365.length+D.vaw.length)+' билда';
+document.getElementById('c-vbr').textContent=D.vbr.length;
+document.getElementById('c-vbo').textContent=D.vb365.length;
+document.getElementById('c-vaw').textContent=D.vaw.length;
 const nw=document.getElementById('news');
 if((D.new||[]).length){nw.className='news';nw.innerHTML='Нова версия при последната проверка:<ul>'+D.new.map(n=>`<li>${esc(n.product)} ${esc(n.label||n.build)} (${esc(n.build)})</li>`).join('')+'</ul>'}
 else nw.textContent=D.lastResult||'Няма нови версии при последната проверка.';
 
 const card=(name,kb,x)=>`<article class="card"><div class="k">${esc(name)} · последна версия · ${esc(kb)}${isNew(x.build)?'<span class="new">НОВА</span>':''}</div>
- <h2>${esc(x.build)}</h2><div class="lbl">${esc(x.label)} · ${gb(x.gb)}</div>
+ <h2>${esc(x.build)}</h2><div class="lbl">${esc(x.label)} · ${gb(x.gb)}${x.date?' · '+fmt(x.date):''}</div>
  <a class="dl" href="${esc(x.url)}">${esc(file(x.url))}</a>
  <code class="cmd">${esc(curl(x.url))}</code>
  <div class="row"><button class="btn" data-c="${esc(curl(x.url))}">Копирай curl</button><button class="btn ghost" data-c="${esc(x.url)}">Копирай линка</button></div></article>`;
@@ -703,8 +807,8 @@ document.getElementById('latest').innerHTML=card('Veeam Backup & Replication','K
 let cur='vbr';
 const tabMap={vbr:'vbr',vbo:'vb365',vaw:'vaw'};
 const render=()=>{const q=document.getElementById('q').value.trim().toLowerCase();
- const rows=(D[tabMap[cur]]||[]).filter(x=>!q||(x.label+' '+x.build).toLowerCase().includes(q));
- document.getElementById('tb').innerHTML=rows.length?rows.map(x=>`<tr><td>${esc(x.label)}${isNew(x.build)?'<span class="new">НОВА</span>':''}</td><td><code>${esc(x.build)}</code></td><td class="n">${gb(x.gb)}</td><td><a href="${esc(x.url)}">${esc(file(x.url))}</a></td><td><button class="btn" data-c="${esc(curl(x.url))}">Копирай</button></td></tr>`).join(''):'<tr><td colspan="5">Няма съвпадения.</td></tr>'};
+ const rows=(D[tabMap[cur]]||[]).filter(x=>!q||(x.label+' '+x.build+' '+(x.date||'')+' '+(x.date?fmt(x.date):'')).toLowerCase().includes(q));
+ document.getElementById('tb').innerHTML=rows.length?rows.map(x=>`<tr><td>${esc(x.label)}${isNew(x.build)?'<span class="new">НОВА</span>':''}</td><td><code>${esc(x.build)}</code></td><td class="n">${x.date?fmt(x.date):'—'}</td><td class="n">${gb(x.gb)}</td><td><a href="${esc(x.url)}">${esc(file(x.url))}</a></td><td><button class="btn" data-c="${esc(curl(x.url))}">Копирай</button></td></tr>`).join(''):'<tr><td colspan="6">Няма съвпадения.</td></tr>'};
 const setTab=t=>{cur=tabMap[t]?t:'vbr';document.getElementById('t-vbr').setAttribute('aria-pressed',cur==='vbr');document.getElementById('t-vbo').setAttribute('aria-pressed',cur==='vbo');document.getElementById('t-vaw').setAttribute('aria-pressed',cur==='vaw');render();try{localStorage.setItem('veeam-tab',cur)}catch(e){}};
 document.getElementById('t-vbr').onclick=()=>setTab('vbr');document.getElementById('t-vbo').onclick=()=>setTab('vbo');document.getElementById('t-vaw').onclick=()=>setTab('vaw');
 document.getElementById('q').oninput=render;
