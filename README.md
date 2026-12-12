@@ -21,7 +21,7 @@
   - автоматична поддръжка на светла и тъмна тема според настройките на системата.
 - **Автоматична проверка за нови билдове (`scripts/Check-VeeamBuilds.ps1`)** – проверява KB страниците на Veeam (`kb2680`, `kb4106`, `kb2683`), потвърждава дали директният CDN линк отговаря с HTTP 200, записва лог, показва Windows известие и по избор изтегля новите версии чрез BITS.
 - **Откриване на исторически и текущи билдове (`scripts/Find-VBRBuilds.ps1`, `scripts/Find-VB365Builds.ps1`, `scripts/Find-VAWBuilds.ps1`)** – обхожда известните билдове от KB списъците и тества шаблоните за имена на файлове в CDN на Veeam, като записва валидните линкове и размери в CSV файлове (`data/VBR-found.csv`, `data/VB365-found.csv`, `data/VAW-found.csv`).
-- **Изтегляне на VB365 ISO и VAW ZIP файлове (`scripts/Download-VB365.ps1`, `scripts/Download-VAW.ps1`)** – проверява наличността или изтегля списък с билдове на VB365 v8 (ISO) или VAW v6/v13 (ZIP) с `curl.exe` (с поддръжка за продължаване на прекъснато изтегляне) и изчислява SHA-256 хеш.
+- **Изтегляне на VBR ISO, VB365 ISO и VAW ZIP файлове (`scripts/Download-VBR.ps1`, `scripts/Download-VB365.ps1`, `scripts/Download-VAW.ps1`)** – проверява наличността или изтегля списък с билдове с `curl.exe` (с поддръжка за продължаване на прекъснато изтегляне) и изчислява SHA-256 хеш.
 
 ## Структура
 
@@ -40,6 +40,7 @@ claude-artifact-veeam-new-versions/
 │   ├── Check-VeeamBuilds.ps1
 │   ├── Download-VAW.ps1
 │   ├── Download-VB365.ps1
+│   ├── Download-VBR.ps1
 │   ├── Find-VAWBuilds.ps1
 │   ├── Find-VB365Builds.ps1
 │   └── Find-VBRBuilds.ps1
@@ -56,7 +57,7 @@ claude-artifact-veeam-new-versions/
 - **За PowerShell скриптовете (`scripts/`):**
   - Windows PowerShell 5.1 или PowerShell 7+ под Windows;
   - достъп до интернет (`www.veeam.com`, `download2.veeam.com`, `download5.veeam.com`);
-  - `curl.exe` (вграден в Windows 10/11) – използва се при изтегляне от `Download-VB365.ps1`, `Download-VAW.ps1`, `Find-VB365Builds.ps1`, `Find-VBRBuilds.ps1` и `Find-VAWBuilds.ps1`;
+  - `curl.exe` (вграден в Windows 10/11) – използва се при изтегляне от `Download-VBR.ps1`, `Download-VB365.ps1`, `Download-VAW.ps1`, `Find-VB365Builds.ps1`, `Find-VBRBuilds.ps1` и `Find-VAWBuilds.ps1`;
   - модул `BitsTransfer` (`Start-BitsTransfer`) – използва се при `Check-VeeamBuilds.ps1 -Download`.
 
 ## Употреба
@@ -82,6 +83,16 @@ curl.exe -L -C - --fail -o "VeeamBackup&Replication_13.2.0.193_20261126.iso" "ht
 ```
 
 > При първото стартиране скриптът само записва текущите версии в `veeam-builds.json` като базова линия (без известие и без изтегляне).
+
+### Изтегляне или проверка на VBR ISO файлове
+
+```powershell
+# Проверка на наличност и размери без изтегляне
+.\scripts\Download-VBR.ps1 -CheckOnly
+
+# Изтегляне в избрана папка
+.\scripts\Download-VBR.ps1 -Dir "D:\ISO\Veeam"
+```
 
 ### Изтегляне или проверка на VB365 v8 ISO файлове
 
@@ -133,6 +144,13 @@ curl.exe -L -C - --fail -o "VeeamBackup&Replication_13.2.0.193_20261126.iso" "ht
 | --- | --- | --- | --- |
 | `-Download` | `switch` | `$false` | Изтегля намерените нови билдове чрез `Start-BitsTransfer`. |
 | `-Dir` | `string` | `$env:USERPROFILE\Downloads\Veeam` | Папка за състояние (`veeam-builds.json`), лог (`veeam-check.log`) и изтеглени файлове. |
+
+### `scripts/Download-VBR.ps1`
+
+| Параметър | Тип | По подразбиране | Описание |
+| --- | --- | --- | --- |
+| `-Dir` | `string` | `$env:USERPROFILE\Downloads\Veeam` | Папка за изтегляне на ISO файловете. |
+| `-CheckOnly` | `switch` | `$false` | Само проверява HTTP HEAD и показва размера и URL адреса без изтегляне. |
 
 ### `scripts/Download-VB365.ps1`
 
