@@ -5,13 +5,13 @@
 Табло (единичен HTML файл `index.html`) и PowerShell скриптове за проследяване и намиране на директни CDN линкове към инсталационни ISO/ZIP файлове на Veeam:
 - **Veeam Backup & Replication (VBR)** – KB2680 (`download2.veeam.com/VBR/...`)
 - **Veeam Backup for Microsoft 365 (VB365 / VBO)** – KB4106 (`download5.veeam.com/VBO/...`, `download2.veeam.com/VBO/...`)
-- **Veeam Agent for Microsoft Windows (VAW)** – KB2683 (проверява се от `scripts/Check-VeeamBuilds.ps1`)
+- **Veeam Agent for Microsoft Windows (VAW)** – KB2683 (`download2.veeam.com/VAW/...`)
 
 ## Организация на файловете
 
 - `index.html` – самостоятелно уеб табло с вградени JSON данни в `<script id="veeam-data" type="application/json">`. Поддържа светла и тъмна тема, търсене и копиране на `curl.exe` команди.
 - `scripts/` – PowerShell скриптове за проверка, откриване и изтегляне на билдове.
-- `data/` – CSV/TXT файлове с откритите билдове и URL адреси (`VBR-found.csv`, `VB365-found.csv`, `VBO-URLs.txt`).
+- `data/` – CSV/TXT файлове с откритите билдове и URL адреси (`VBR-found.csv`, `VB365-found.csv`, `VBO-URLs.txt`, `VAW-found.csv`).
 - `assets/` – статични ресурси (`logo.ico`).
 - `docs/` – екранна снимка (`screenshot.png`) за `README.md`.
 

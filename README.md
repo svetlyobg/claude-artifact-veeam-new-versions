@@ -16,11 +16,11 @@
 ## Възможности
 
 - **Уеб табло (`index.html`)** – самостоятелен HTML файл без външни зависимости (освен Google Fonts), който показва:
-  - карти с последните версии на VBR и VB365, размер на файла, директен CDN линк и бутони за копиране на `curl.exe` команда или URL;
-  - пълна таблица с всички известни билдове, превключване между **VBR** и **VB365 / VBO** и мигновено търсене по версия или билд;
+  - карти с последните версии на VBR, VB365 и VAW, размер на файла, директен CDN линк и бутони за копиране на `curl.exe` команда или URL;
+  - пълна таблица с всички известни билдове, превключване между **VBR**, **VB365 / VBO** и **VAW** и мигновено търсене по версия или билд;
   - автоматична поддръжка на светла и тъмна тема според настройките на системата.
 - **Автоматична проверка за нови билдове (`scripts/Check-VeeamBuilds.ps1`)** – проверява KB страниците на Veeam (`kb2680`, `kb4106`, `kb2683`), потвърждава дали директният CDN линк отговаря с HTTP 200, записва лог, показва Windows известие и по избор изтегля новите версии чрез BITS.
-- **Откриване на исторически и текущи билдове (`scripts/Find-VBRBuilds.ps1`, `scripts/Find-VB365Builds.ps1`)** – обхожда известните билдове от KB списъците и тества шаблоните за имена на файлове в CDN на Veeam, като записва валидните линкове и размери в CSV файлове (`data/VBR-found.csv`, `data/VB365-found.csv`).
+- **Откриване на исторически и текущи билдове (`scripts/Find-VBRBuilds.ps1`, `scripts/Find-VB365Builds.ps1`, `scripts/Find-VAWBuilds.ps1`)** – обхожда известните билдове от KB списъците и тества шаблоните за имена на файлове в CDN на Veeam, като записва валидните линкове и размери в CSV файлове (`data/VBR-found.csv`, `data/VB365-found.csv`, `data/VAW-found.csv`).
 - **Изтегляне на VB365 ISO файлове (`scripts/Download-VB365.ps1`)** – проверява наличността или изтегля списък с VB365 v8 ISO файлове с `curl.exe` (с поддръжка за продължаване на прекъснато изтегляне) и изчислява SHA-256 хеш.
 
 ## Структура
@@ -30,6 +30,7 @@ claude-artifact-veeam-new-versions/
 ├── assets/
 │   └── logo.ico
 ├── data/
+│   ├── VAW-found.csv
 │   ├── VB365-found.csv
 │   ├── VBO-URLs.txt
 │   └── VBR-found.csv
@@ -38,6 +39,7 @@ claude-artifact-veeam-new-versions/
 ├── scripts/
 │   ├── Check-VeeamBuilds.ps1
 │   ├── Download-VB365.ps1
+│   ├── Find-VAWBuilds.ps1
 │   ├── Find-VB365Builds.ps1
 │   └── Find-VBRBuilds.ps1
 ├── .gitignore
@@ -53,7 +55,7 @@ claude-artifact-veeam-new-versions/
 - **За PowerShell скриптовете (`scripts/`):**
   - Windows PowerShell 5.1 или PowerShell 7+ под Windows;
   - достъп до интернет (`www.veeam.com`, `download2.veeam.com`, `download5.veeam.com`);
-  - `curl.exe` (вграден в Windows 10/11) – използва се при изтегляне от `Download-VB365.ps1`, `Find-VB365Builds.ps1` и `Find-VBRBuilds.ps1`;
+  - `curl.exe` (вграден в Windows 10/11) – използва се при изтегляне от `Download-VB365.ps1`, `Find-VB365Builds.ps1`, `Find-VBRBuilds.ps1` и `Find-VAWBuilds.ps1`;
   - модул `BitsTransfer` (`Start-BitsTransfer`) – използва се при `Check-VeeamBuilds.ps1 -Download`.
 
 ## Употреба
@@ -104,6 +106,12 @@ curl.exe -L -C - --fail -o "VeeamBackup&Replication_13.2.0.193_20261126.iso" "ht
 
 # VB365 – само v7 и v8 с автоматично изтегляне на намерените
 .\scripts\Find-VB365Builds.ps1 -MinMajor 7 -Download
+
+# VAW – проверка на всички известни билдове (v1..v13)
+.\scripts\Find-VAWBuilds.ps1
+
+# VAW – само v6 и v13 с автоматично изтегляне на намерените
+.\scripts\Find-VAWBuilds.ps1 -MinMajor 6 -Download
 ```
 
 ## Параметри на скриптовете
@@ -139,6 +147,14 @@ curl.exe -L -C - --fail -o "VeeamBackup&Replication_13.2.0.193_20261126.iso" "ht
 | `-DaysBefore` | `int` | `30` | Брой дни преди датата на изданието в KB2680 за търсене на ISO датата. |
 | `-DaysAfter` | `int` | `3` | Брой дни след датата на изданието в KB2680 за търсене на ISO датата. |
 | `-Download` | `switch` | `$false` | Изтегля намерените ISO файлове с `curl.exe`. |
+
+### `scripts/Find-VAWBuilds.ps1`
+
+| Параметър | Тип | По подразбиране | Описание |
+| --- | --- | --- | --- |
+| `-Dir` | `string` | `$env:USERPROFILE\Downloads\Veeam` | Папка за изходния файл `VAW-found.csv` и евентуалните изтегляния. |
+| `-MinMajor` | `int` | `1` | Минимална основна версия за проверка (напр. `6` проверява само v6 и v13). |
+| `-Download` | `switch` | `$false` | Изтегля намерените файлове с `curl.exe` (с продължаване при прекъсване). |
 
 ## Бележки
 
