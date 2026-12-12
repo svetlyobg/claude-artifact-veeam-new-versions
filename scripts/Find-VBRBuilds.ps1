@@ -117,7 +117,7 @@ $found = foreach ($rel in $releases) {
     $hit = $null
     foreach ($u in (Get-Candidates $label $b $date $known)) {
         $len = Get-Head $u
-        if ($len) { $hit = [pscustomobject]@{ Version = $label; Build = $b; GB = [math]::Round($len/1GB,2); Bytes = $len; Url = $u }; break }
+        if ($len) { $hit = [pscustomobject]@{ Version = $label; Build = $b; Date = $date; GB = [math]::Round($len/1GB,2); Bytes = $len; Url = $u }; break }
     }
     if ($hit) { Write-Host ("{0,-16} {1,-13} OK  {2,5} GB  {3}" -f $label, $b, $hit.GB, $hit.Url) -ForegroundColor Green; $hit }
     else      { Write-Host ("{0,-16} {1,-13} --  not found" -f $label, $b) -ForegroundColor DarkGray }
